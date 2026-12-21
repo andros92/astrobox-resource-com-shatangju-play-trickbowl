@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.shatangju.play.trickbowl",
+    "restype": "quick_app",
+    "name": "怪招保龄球",
+    "description": "前几局还在撞球瓶，转眼就要把鸡蛋打进移动的煎锅。十一局挑战里，你会用保龄球砸砖、投篮，还得在观鸟时躲开小鸟，撞飞一只就扣一分。\n按住左侧或右侧加速，横滑换向，松手靠惯性滑行。借两侧跳板把球弹起来。轻点对话继续，暂停后可到球手席换球，最多八球同场，单指切换操控。原作 Alfonzo’s Bowling Challenge · Andrew Anderson。\n\n游戏免费。首次游玩请从外部链接下载同名安卓同步器。保持小米运动健康在后台连接手环，断开其他管理工具的设备连接。打开腕上游戏和同步器，允许通信权限，未弹窗时点「申请权限」，再点「解锁游戏」。解锁后可离线游玩。预览为模拟器截图。",
+    "preview": [
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png",
+      "media/5.png",
+      "media/6.png",
+      "media/7.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "怪招保龄球 安卓同步器下载",
+      "url": "https://box.shatangju.wang/synchronizers/play-trickbowl/0d2758b1412328eb5ad05608661ca8e4aa1a464021e467dd88b16254171d688b.apk",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-RedmiWatch5-eSIM-6-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-RedmiWatch5-eSIM-6-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-RedmiWatch5-eSIM-6-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9Pro-10Pro-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "downloads/怪招保龄球-手环9Pro-10Pro-1.0.1.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
